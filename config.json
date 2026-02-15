@@ -1,0 +1,25 @@
+{
+    "theme": "dark",
+    "language": "ar",
+    "company_name": "بشمقاول للمقاولات",
+    "owner_name": "المدير العام",
+    "username": "admin",
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "default_daily_rate": 500,
+    "ollama": {
+        "host": "localhost",
+        "port": 11434,
+        "model": "qwen3:8b",
+        "timeout": 180,
+        "context_length": 8192
+    },
+    "qwen": {
+        "api_key": "",
+        "base_url": "https://api.together.xyz/v1",
+        "model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+        "temperature": 0.3,
+        "max_tokens": 4096,
+        "timeout": 120,
+        "provider": "together"
+    }
+}
