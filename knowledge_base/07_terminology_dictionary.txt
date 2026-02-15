@@ -1,0 +1,173 @@
+# قاموس مصطلحات البناء والمقاولات
+# Construction & Contracting Terminology Dictionary
+
+## مصطلحات العقود (Contract Terms)
+
+| العربية | الإنجليزية | الشرح |
+|---------|-----------|-------|
+| صاحب العمل | Employer/Owner | الجهة المالكة للمشروع |
+| المقاول الرئيسي | Main Contractor | المنفذ الرئيسي للمشروع |
+| المقاول الفرعي | Subcontractor | منفذ جزء من الأعمال |
+| الاستشاري | Consultant | المشرف الفني على المشروع |
+| المهندس المقيم | Resident Engineer | المهندس المتواجد بالموقع |
+| كراسة الشروط | Specifications | المواصفات الفنية |
+| جدول الكميات | Bill of Quantities (BOQ) | قائمة البنود والكميات |
+| أمر تغيير | Variation Order | تعديل على نطاق العمل |
+| شهادة الدفع | Payment Certificate | وثيقة صرف المستحقات |
+| الاستلام الابتدائي | Provisional Acceptance | التسليم المبدئي |
+| الاستلام النهائي | Final Acceptance | التسليم بعد انتهاء الضمان |
+| ضمان حسن التنفيذ | Performance Bond | ضمان بنكي للأداء |
+| غرامة التأخير | Delay Penalty | جزاء التأخير عن الموعد |
+
+---
+
+## مصطلحات الإنشاءات (Construction Terms)
+
+### الأعمال الخرسانية:
+| العربية | الإنجليزية |
+|---------|-----------|
+| خرسانة مسلحة | Reinforced Concrete |
+| حديد التسليح | Rebar/Reinforcement |
+| القالب/الشدة | Formwork |
+| الخلط | Mix/Batching |
+| الصب | Pouring/Casting |
+| المعالجة | Curing |
+| هزاز | Vibrator |
+| إجهاد الضغط | Compressive Strength |
+| نسبة الماء للأسمنت | Water-Cement Ratio |
+| إضافات الخرسانة | Admixtures |
+
+### الأعمال الإنشائية:
+| العربية | الإنجليزية |
+|---------|-----------|
+| الأساسات | Foundations |
+| الأعمدة | Columns |
+| الجسور/الكمرات | Beams |
+| البلاطات | Slabs |
+| الجدران | Walls |
+| السقف | Roof |
+| السلالم | Stairs |
+| المصعد | Elevator |
+| فاصل التمدد | Expansion Joint |
+| العزل المائي | Waterproofing |
+
+---
+
+## مصطلحات التشطيبات (Finishing Terms)
+
+### أعمال البلاط:
+| العربية | الإنجليزية |
+|---------|-----------|
+| سيراميك | Ceramic Tiles |
+| بورسلين | Porcelain Tiles |
+| رخام | Marble |
+| جرانيت | Granite |
+| الروبة | Grout |
+| مادة لاصقة | Adhesive |
+| المونة | Mortar |
+| فاصل البلاط | Tile Spacer |
+| قطاع الزوايا | Edge Trim |
+| المسطرين المسنن | Notched Trowel |
+
+### أعمال الدهانات:
+| العربية | الإنجليزية |
+|---------|-----------|
+| البرايمر | Primer |
+| المعجون | Putty |
+| الدهان المائي | Emulsion Paint |
+| دهان زيتي | Oil Paint |
+| ورنيش | Varnish |
+| الرول | Roller |
+| الفرشاة | Brush |
+| الرش | Spray |
+
+---
+
+## مصطلحات الكهرباء (Electrical Terms)
+
+| العربية | الإنجليزية |
+|---------|-----------|
+| لوحة التوزيع | Distribution Board |
+| قاطع دورة | Circuit Breaker |
+| سلك | Wire/Cable |
+| مفتاح | Switch |
+| مقبس/بلك | Socket/Outlet |
+| إنارة | Lighting |
+| مروحة | Fan |
+| مكيف | Air Conditioner |
+| تأريض | Grounding/Earthing |
+| جهد | Voltage |
+| تيار | Current |
+| قدرة | Power/Wattage |
+
+---
+
+## مصطلحات السباكة (Plumbing Terms)
+
+| العربية | الإنجليزية |
+|---------|-----------|
+| مواسير | Pipes |
+| صمام/محبس | Valve |
+| خلاط | Mixer/Faucet |
+| مغسلة | Wash Basin |
+| مرحاض | Toilet/WC |
+| بانيو | Bathtub |
+| سخان مياه | Water Heater |
+| خزان علوي | Overhead Tank |
+| مضخة | Pump |
+| صرف صحي | Sewage |
+| مصفاة | Drain |
+| كوع | Elbow |
+| تي | Tee |
+
+---
+
+## مصطلحات المعدات (Equipment Terms)
+
+| العربية | الإنجليزية |
+|---------|-----------|
+| حفارة | Excavator |
+| لودر | Loader |
+| شيول | Backhoe |
+| رافعة برجية | Tower Crane |
+| رافعة متحركة | Mobile Crane |
+| خلاطة | Mixer |
+| مضخة خرسانة | Concrete Pump |
+| رصاصة | Compactor |
+| جريدر | Grader |
+| بلدوزر | Bulldozer |
+| شاحنة قلاب | Dump Truck |
+| سقالة | Scaffold |
+
+---
+
+## مصطلحات المساحة (Surveying Terms)
+
+| العربية | الإنجليزية |
+|---------|-----------|
+| ميزان المساحة | Level |
+| التيودوليت | Theodolite |
+| محطة رصد كلية | Total Station |
+| GPS | GPS |
+| المنسوب | Level/Elevation |
+| الإحداثيات | Coordinates |
+| خط الأساس | Baseline |
+| نقطة مرجعية | Benchmark |
+| الميل/الانحدار | Slope/Grade |
+| المساحة | Area |
+| الحجم | Volume |
+
+---
+
+## وحدات القياس (Units of Measurement)
+
+| الوحدة | الرمز | الاستخدام |
+|--------|-------|----------|
+| متر مربع | م² / m² | المساحات |
+| متر مكعب | م³ / m³ | الحجوم |
+| متر طولي | م.ط / l.m | الأطوال |
+| كيلوغرام | كجم / kg | الأوزان |
+| طن | طن / ton | الأوزان الكبيرة |
+| لتر | لتر / L | السوائل |
+| نيوتن/مم² | N/mm² | الإجهادات |
+| ميجاباسكال | MPa | قوة الخرسانة |
