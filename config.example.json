@@ -1,0 +1,25 @@
+{
+  "theme": "light",
+  "language": "ar",
+  "company_name": "Your Company Name",
+  "owner_name": "General Manager",
+  "username": "admin",
+  "password": "CHANGE_ME",
+  "default_daily_rate": 0,
+  "ollama": {
+    "host": "localhost",
+    "port": 11434,
+    "model": "llama3.2",
+    "timeout": 120,
+    "context_length": 4096
+  },
+  "qwen": {
+    "api_key": "YOUR_API_KEY",
+    "base_url": "https://api.together.xyz/v1",
+    "model": "Qwen/Qwen2.5-72B-Instruct-Turbo",
+    "temperature": 0.1,
+    "max_tokens": 2048,
+    "timeout": 120,
+    "provider": "together"
+  }
+}
